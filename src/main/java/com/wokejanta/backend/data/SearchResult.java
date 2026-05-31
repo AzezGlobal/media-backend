@@ -4,10 +4,8 @@ public class SearchResult {
     private int id;
     private String title;
     private String summary;
+    private String transcript;
     private boolean isFake;
-
-    // Getters and setters for all fields (id, title, summary, isFake)
-    // ... (IntelliJ IDEA can generate these for you)
 
     public int getId() {
         return id;
@@ -33,6 +31,14 @@ public class SearchResult {
         this.summary = summary;
     }
 
+    public String getTranscript() {
+        return transcript;
+    }
+
+    public void setTranscript(String transcript) {
+        this.transcript = transcript;
+    }
+
     public boolean isFake() {
         return isFake;
     }
@@ -41,4 +47,3 @@ public class SearchResult {
         isFake = fake;
     }
 }
-
